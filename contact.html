@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">PORTFOLIO.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section style="padding-top: 150px;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h1 style="font-size: 3rem; margin-bottom: 1rem;">Let's <span style="color: var(--primary);">Connect</span></h1>
+                <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="reveal-on-scroll">
+                    <div class="glass-card" style="margin-bottom: 2rem;">
+                        <h2 style="margin-bottom: 2rem; color: var(--primary);">Student Identity</h2>
+                        <div class="info-item">
+                            <h4>Full Name</h4>
+                            <p>Philipi Lontoh</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Student ID / NIM</h4>
+                            <p>220211060240</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Major</h4>
+                            <p>Informatika (Computer Science)</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Email</h4>
+                            <p>philipi.lontoh@example.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-on-scroll">
+                    <form class="contact-form glass-card">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Project Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Philipi Lontoh (220211060240). Built with passion and code.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
